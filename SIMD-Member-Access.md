@@ -4,5 +4,5 @@ This is a page for keeping track of members  with different levels of access to 
 |----------------|------------------|--------------|
 | jacobcreech    | jacobCreech#3467 | 3            |
 | danpaul000     | danpaul000#1018  | 3            |
-| mvines         | mvines#6646      | 1            |
+| mvines         | mvines#6646      | 2            |
 | taozhu-chicago | Tao#2945         | 1            |
