@@ -9,3 +9,4 @@ This is a page for keeping track of members  with different levels of access to 
 | HaoranYi       | haoranyi#9493    | 1            |
 | Ashwin         | ashwinsekar#3708 | 1            |
 | taozhu-chicago | Tao#2945         | 1            |
+| brooksprumo    | brooks#7217      | 1            |
