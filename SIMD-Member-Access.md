@@ -11,3 +11,4 @@ This is a page for keeping track of members  with different levels of access to 
 | taozhu-chicago | Tao#2945         | 1            |
 | brooksprumo    | brooks#7217      | 1            |
 | behzadnouri    | behzad#1355      | 1            |
+| joncinque      | jon#1892         | 1            |
